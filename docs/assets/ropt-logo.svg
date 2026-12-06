@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" role="img" aria-labelledby="title desc">
+  <title id="title">Ropt</title>
+  <desc id="desc">Three rubies mark an optimal assignment in a three-by-three matrix beside the Ropt wordmark.</desc>
+  <rect x="1" y="1" width="418" height="138" rx="24" fill="#192139" stroke="#424c67" stroke-width="2"/>
+  <g fill="#45516b">
+    <rect x="26" y="29" width="24" height="24" rx="5"/>
+    <rect x="84" y="29" width="24" height="24" rx="5"/>
+    <rect x="55" y="58" width="24" height="24" rx="5"/>
+    <rect x="84" y="58" width="24" height="24" rx="5"/>
+    <rect x="26" y="87" width="24" height="24" rx="5"/>
+    <rect x="55" y="87" width="24" height="24" rx="5"/>
+  </g>
+  <g id="ruby">
+    <path d="M55 38 61 30h12l6 8-12 15z" fill="#ff667f"/>
+    <path d="m55 38 12 15-5-15z" fill="#c3385d"/>
+    <path d="m62 38 5-8 6 8z" fill="#ffc2ce"/>
+  </g>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#ruby" transform="translate(-29 29)"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#ruby" transform="translate(29 58)"/>
+  <path d="M133 26v88" stroke="#45516b"/>
+  <g fill="none" stroke="#fff7f2" stroke-width="9" stroke-linejoin="round">
+    <path d="M163 99V39h20c28 0 28 32 0 32h-20m22 0 23 28"/>
+    <circle cx="238" cy="78" r="18"/>
+    <path d="M277 116V59m0 19a18 18 0 1 1 36 0 18 18 0 1 1-36 0"/>
+    <path d="M340 42v42q0 17 20 11m-32-34h32"/>
+  </g>
+</svg>
