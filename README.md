@@ -168,7 +168,7 @@ Ropt::VectorMatrixMath::OperationVectors.new(quantities, prices).inner_product
 
 ## Development and contributing
 
-Use **Ruby 3.4.5** for development to match CI. From the repository root, run:
+Use **Ruby 3.4.5** for local development. CI uses the latest Ruby 3.4 patch release. From the repository root, run:
 
 ```sh
 bundle install
